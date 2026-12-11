@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "report_date": "2026-12-11",
+  "timezone": "Asia/Shanghai",
+  "scheduled_at": "2026-12-11T08:00:00+08:00",
+  "cutoff_at": "2026-12-11T07:58:00+08:00",
+  "window_start": "2026-12-10T07:58:00+08:00",
+  "prepared_at": "2026-12-11T20:58:27.215694+08:00",
+  "is_demo": false,
+  "status": "partial",
+  "coverage": {
+    "policy": "unconfigured",
+    "announcement": "unconfigured",
+    "industry": "ok",
+    "overseas": "ok",
+    "assets": "unconfigured",
+    "calendar": "unconfigured",
+    "risk": "unconfigured"
+  },
+  "items": [
+    {
+      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+      "source": "Federal Reserve Board",
+      "published_at": "2026-12-11T00:45:00+08:00",
+      "collected_at": "2026-12-11T20:58:22.220490+08:00",
+      "category": "overseas",
+      "reliability": "A",
+      "sectors": [],
+      "stocks": [],
+      "risk_note": null,
+      "is_demo": false,
+      "classification_basis": "标题关键词规则，仅供研究；不是公司正式行业分类",
+      "summary": "系统独立核查提示：Federal Reserve Board于2026-12-11发布一则信息。应核对适用对象、实施日期及附件；尚未验证其对A股个股业绩或价格的影响。",
+      "summary_method": "independent_metadata_analysis_v1",
+      "source_id": "fed-press",
+      "license_basis_url": "https://www.federalreserve.gov/disclaimer.htm",
+      "license_checked_on": "2026-11-18",
+      "id": "434aa6ab3baf057724c7b1a93e8f4a91af9a561c67ba3cd2230085e019df3f3a"
+    },
+    {
+      "title": "商务部新闻发言人就欧盟发布“多元化欧盟”一揽子方案答记者问",
+      "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_e74c1fc4b1f44cb983ad5aa238d362ae.html",
+      "source": "商务部网站",
+      "published_at": "2026-12-10T20:54:00+08:00",
+      "collected_at": "2026-12-11T20:58:27.215458+08:00",
+      "category": "industry",
+      "reliability": "A",
+      "sectors": [],
+      "stocks": [],
+      "risk_note": null,
+      "is_demo": false,
+      "original_type": "原创",
+      "original_source": "商务部新闻办公室",
+      "publication_time_basis": "visible_original_publication_strip_minute_precision",
+      "metadata_pubdate": "2026-12-10 21:11",
+      "attribution": "文章来源：商务部网站",
+      "classification_basis": "标题关键词规则，仅供研究；不是公司正式行业分类",
+      "summary": "系统独立核查提示：商务部网站于2026-12-10发布一则信息。应核对适用对象、实施日期及附件；尚未验证其对A股个股业绩或价格的影响。",
+      "summary_method": "independent_metadata_analysis_v1",
+      "source_id": "mofcom-original",
+      "license_basis_url": "https://www.mofcom.gov.cn/fzlm/wzsm/index.html",
+      "license_checked_on": "2026-11-18",
+      "id": "cde1affd8508ee34e3596bd7f5bad420c35ce8d0d2683e782a6664f9ebfe544d"
+    },
+    {
+      "title": "商务部新闻发言人就美国会将相关涉华消极法案纳入《2027财年国防授权法案》审议文本答记者问",
+      "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_e4767e6410fc44da95233ef8c9a28790.html",
+      "source": "商务部网站",
+      "published_at": "2026-12-10T20:35:00+08:00",
+      "collected_at": "2026-12-11T20:58:27.215458+08:00",
+      "category": "industry",
+      "reliability": "A",
+      "sectors": [],
+      "stocks": [],
+      "risk_note": null,
+      "is_demo": false,
+      "original_type": "原创",
+      "original_source": "商务部新闻办公室",
+      "publication_time_basis": "visible_original_publication_strip_minute_precision",
+      "metadata_pubdate": "2026-12-10 20:37",
+      "attribution": "文章来源：商务部网站",
+      "classification_basis": "标题关键词规则，仅供研究；不是公司正式行业分类",
+      "summary": "系统独立核查提示：商务部网站于2026-12-10发布一则信息。应核对适用对象、实施日期及附件；尚未验证其对A股个股业绩或价格的影响。",
+      "summary_method": "independent_metadata_analysis_v1",
+      "source_id": "mofcom-original",
+      "license_basis_url": "https://www.mofcom.gov.cn/fzlm/wzsm/index.html",
+      "license_checked_on": "2026-11-18",
+      "id": "8cf41fb21b3957628fbe44e57e4c308c567e3ba67abe244dec46d70ef299d5cb"
+    }
+  ],
+  "top_ids": [
+    "434aa6ab3baf057724c7b1a93e8f4a91af9a561c67ba3cd2230085e019df3f3a",
+    "cde1affd8508ee34e3596bd7f5bad420c35ce8d0d2683e782a6664f9ebfe544d",
+    "8cf41fb21b3957628fbe44e57e4c308c567e3ba67abe244dec46d70ef299d5cb"
+  ],
+  "themes": [],
+  "risks": [],
+  "ranking_method": "来源级别优先、发布时间倒序；非阅读量或涨幅榜",
+  "edition": "morning",
+  "edition_label": "08:00盘前日报",
+  "generated_at": "2026-12-11T20:58:27.215694+08:00",
+  "sources": [
+    {
+      "id": "fed-press",
+      "source": "Federal Reserve Board",
+      "feed_url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "allowed_hosts": [
+        "www.federalreserve.gov"
+      ],
+      "public_reuse": {
+        "decision": "allowed",
+        "basis_url": "https://www.federalreserve.gov/disclaimer.htm",
+        "checked_on": "2026-11-18",
+        "allowed_article_prefixes": [
+          "/newsevents/pressreleases/"
+        ],
+        "restriction": "仅Board自身公有领域发布，署名Federal Reserve Board；排除第三方、图片、标识、模型和单独声明受限内容。仅保留标题及元数据。"
+      },
+      "checked_at": "2026-12-11T20:58:22.221828+08:00",
+      "fetch_status": "ok",
+      "parsed_count": 20,
+      "error_type": null,
+      "reliability": "A"
+    },
+    {
+      "id": "ecb-press",
+      "source": "European Central Bank",
+      "feed_url": "https://www.ecb.europa.eu/rss/press.html",
+      "allowed_hosts": [
+        "www.ecb.europa.eu"
+      ],
+      "public_reuse": {
+        "decision": "allowed",
+        "basis_url": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
+        "checked_on": "2026-11-18",
+        "allowed_article_prefixes": [
+          "/press/pr/"
+        ],
+        "restriction": "准确署名ECB，独立分析明确标记；排除署名作品、第三方、图片及标识，不嵌套原站。"
+      },
+      "checked_at": "2026-12-11T20:58:22.666440+08:00",
+      "fetch_status": "ok",
+      "parsed_count": 1,
+      "error_type": null,
+      "reliability": "A"
+    },
+    {
+      "id": "mofcom-original",
+      "source": "商务部网站",
+      "feed_url": "https://www.mofcom.gov.cn/xwfb/index.html",
+      "allowed_hosts": [
+        "www.mofcom.gov.cn"
+      ],
+      "public_reuse": {
+        "decision": "allowed",
+        "basis_url": "https://www.mofcom.gov.cn/fzlm/wzsm/index.html",
+        "checked_on": "2026-11-18",
+        "allowed_article_prefixes": [
+          "/xwfb/xwfyrth/art/",
+          "/xwfb/rcxwfb/art/",
+          "/xwfb/sjfzrfb/art/"
+        ],
+        "restriction": "必须逐条标注原创；署名“文章来源：商务部网站”；转载、编译、摘编及第三方内容一律排除。"
+      },
+      "checked_at": "2026-12-11T20:58:27.215691+08:00",
+      "fetch_status": "ok",
+      "parsed_count": 4,
+      "error_type": null,
+      "reliability": "A"
+    }
+  ],
+  "limitations": [
+    "免费RSS样本，不覆盖全部公告、行情或风险",
+    "板块是标题关键词观察，股票代码只取原题显式代码",
+    "仅许可范围内原标题和元数据；核查提示为系统独立模板，不是新闻摘要；不保存正文、图片或受保护摘要",
+    "RSS可能只保留近期条目；迟跑可能遗漏盘前消息"
+  ],
+  "report_id": "c12e8fcbd61c4146a7b7304622a552ce7eece7deba87b91384a4dfd86756ee6f"
+}

@@ -1,7 +1,15 @@
 {
   "schema_version": 1,
-  "latest_success_date": "2026-12-10",
+  "latest_success_date": "2026-12-11",
   "reports": [
+    {
+      "date": "2026-12-11",
+      "file": "data/reports/2026-12-11.json",
+      "generated_at": "2026-12-11T20:58:27.215694+08:00",
+      "count": 3,
+      "edition": "morning",
+      "status": "partial"
+    },
     {
       "date": "2026-12-10",
       "file": "data/reports/2026-12-10.json",
